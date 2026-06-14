@@ -41,16 +41,16 @@
               <a class="nav-link" href="#">Home <span class="sr-only">(current)</span></a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="#">About</a>
+              <a class="nav-link" href="#about">About</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="#">work</a>
+              <a class="nav-link" href="#work">Work</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="#">blog</a>
+              <a class="nav-link" href="#blog">Blog</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="#">contact</a>
+              <a class="nav-link" href="#contact-form">Contact</a>
             </li>
           </ul>
         </div>
@@ -112,7 +112,7 @@
     <!-- end features -->
 
     <!-- start overview -->
-    <div class="overview text-center ">
+    <div class="overview text-center " id="about">
       <div class="container">
         <h2>Company Overview</h2>
         <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. lvoluptatem.</p>
@@ -123,7 +123,7 @@
     <!-- end overview -->
 
     <!-- start features work -->
-    <div class="features-work text-center">
+    <div class="features-work text-center" id="work">
       <div class="container">
         <h2>Features Work</h2>
         <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. lvoluptatem.</p>
@@ -167,7 +167,7 @@
     <!-- end features work -->
 
     <!-- start latest post -->
-    <div class="latest-post">
+    <div class="latest-post" id="blog">
       <div class="container">
         <h2 class="text-center">Latest Posts</h2>
         <p class="text-center">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. lvoluptatem.</p>
@@ -260,7 +260,7 @@
     <!-- start pricing -->
     <div class="prising-table text-center">
       <div class="container">
-        <h2>Prising Table</h2>
+        <h2>Pricing Table</h2>
         <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. lvoluptatem.</p>
         <div class="row">
           <div class="col-md-6 col-lg-4">
@@ -352,20 +352,20 @@
             <div class="box">
               <i class="fa fa-heart fa-fw fa-5x"></i>
               <span>753</span>
-              <p>Happy Clients</p></div>
+              <p>Projects Done</p></div>
           </div>
           <div class="col-sm-6 col-lg-3">
             <div class="box">
             <i class="fa fa-briefcase fa-fw fa-5x"></i>
             <span>159</span>
-            <p>Happy Clients</p>
+            <p>Awards Won</p>
             </div>
           </div>
           <div class="col-sm-6 col-lg-3">
             <div class="box">
               <i class="fa fa-comments fa-fw fa-5x"></i>
               <span>257</span>
-              <p>Happy Clients</p>
+              <p>Team Members</p>
             </div>
           </div>
         </div>
@@ -381,13 +381,53 @@
             <p>You think we're cool? let's work together</p>
           </div>
           <div class="col-lg-4 text-center text-lg-right">
-            <a href="#">Contact Us</a>
+            <a href="#contact-form">Contact Us</a>
           </div>
         </div>
       </div>
     </div>
     <!-- end conatact us -->
-    
+
+    <!-- start contact form -->
+    <div class="contact-form-section" id="contact-form">
+      <div class="container">
+        <h2 class="text-center">Get In Touch</h2>
+        <p class="text-center">Have a project in mind? Send us a message and we'll get back to you as soon as possible.</p>
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thank-you">
+              <input type="hidden" name="form-name" value="contact">
+              <p style="display:none">
+                <label>Don't fill this out: <input name="bot-field"></label>
+              </p>
+              <div class="form-row">
+                <div class="form-group col-md-6">
+                  <label for="contactName">Name</label>
+                  <input type="text" class="form-control" id="contactName" name="name" placeholder="Your Name" required>
+                </div>
+                <div class="form-group col-md-6">
+                  <label for="contactEmail">Email</label>
+                  <input type="email" class="form-control" id="contactEmail" name="email" placeholder="Your Email" required>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="contactSubject">Subject</label>
+                <input type="text" class="form-control" id="contactSubject" name="subject" placeholder="Subject" required>
+              </div>
+              <div class="form-group">
+                <label for="contactMessage">Message</label>
+                <textarea class="form-control" id="contactMessage" name="message" rows="6" placeholder="Your message..." required></textarea>
+              </div>
+              <div class="text-center">
+                <button type="submit" class="btn-submit">Send Message</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- end contact form -->
+
     <!-- start footer -->
     <div class="footer">
       <div class="container">
@@ -445,7 +485,7 @@
     <div class="copyright">
       <div class="container">
         <div class="row">
-          <div class="col-sm-6 text-center text-sm-left mb-3 mb-sm-0">Copyright 2017 EliteCorp &copy;</div>
+          <div class="col-sm-6 text-center text-sm-left mb-3 mb-sm-0">Copyright 2024 EliteCorp &copy;</div>
           <div class="col-sm-6 text-center text-sm-right">
             <i class="fa fa-facebook"></i>
             <i class="fa fa-twitter"></i>
